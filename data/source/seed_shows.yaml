@@ -32,6 +32,57 @@
   source: listing
   source_url: https://knifemakersguild.com/shows
   zip: '37861'
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-01-02'
+  end_date: '2027-01-03'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: 49th Annual Gator Knife Show
   start_date: '2027-01-29'
   end_date: '2027-01-31'
@@ -51,6 +102,23 @@
   source: seed
   source_url: https://gatorknifeshow.com/
   zip: '33804'
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Oklahoma's Largest Knife Show
   start_date: '2027-02-12'
   end_date: '2027-02-13'
@@ -69,6 +137,23 @@
   organizer: OKC Fairpark
   source: seed
   source_url: https://okcfairpark.com/schedule/
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-02-13'
+  end_date: '2027-02-14'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: California Custom Knife Show - Spring
   start_date: '2027-02-20'
   end_date: '2027-02-21'
@@ -87,6 +172,23 @@
   organizer: Recon1 shows
   source: seed
   source_url: https://recon1.com/pages/ccks-spring
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-02-20'
+  end_date: '2027-02-21'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: NCCA Wallingford Knife Show
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -137,6 +239,39 @@
   organizer: Maplewood Forge
   source_url: https://www.knifemagazine.com/event/spirit-of-the-blade-custom-knife-show/
   zip: '45373'
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-03-06'
+  end_date: '2027-03-07'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: MWCA Rochester Gun & Knife Show
+  start_date: '2027-03-06'
+  end_date: '2027-03-07'
+  city: Rochester
+  state: MN
+  categories:
+  - knives
+  url: https://www.showsbee.com/fairs/24894-MWCA-Show-Rochester-2027.html
+  series_id: mwca-rochester-gun-knife-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.showsbee.com/fairs/24894-MWCA-Show-Rochester-2027.html
+  venue: Graham Arena Complex
+  organizer: Minnesota Weapons Collectors Association
+  zip: '55905'
 - name: Blade Show Texas
   start_date: '2027-03-12'
   end_date: '2027-03-13'
@@ -153,6 +288,39 @@
   source: seed
   source_url: https://bladeshowtexas.com
   zip: '76102'
+- name: Show-ME Gun & Knife Show
+  start_date: '2027-03-12'
+  end_date: '2027-03-14'
+  city: Cape Girardeau
+  state: MO
+  categories:
+  - knives
+  url: https://boisegunclub.com/missouri/events/show-me-gun-knife-shows-20270312
+  series_id: show-me-gun-knife-show-cape-girardeau
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://boisegunclub.com/missouri/events/show-me-gun-knife-shows-20270312
+  venue: The Show Me Center
+  organizer: Missouri Gun & Knife Shows
+  zip: '63703'
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-03-13'
+  end_date: '2027-03-14'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Kentucky Knife Exposition
   start_date: '2027-03-18'
   end_date: '2027-03-19'
@@ -204,6 +372,20 @@
   organizer: Tryon International
   source: seed
   source_url: https://tryon.com/wnc-custom-knife-invitational
+- name: Wanenmacher's Tulsa Arms Show (gun & knife show)
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Tulsa
+  state: OK
+  categories:
+  - knives
+  url: https://boisegunclub.com/oklahoma/events/wanenmacher-s-tulsa-arms-show-20270403
+  series_id: wanenmachers-tulsa-arms-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://boisegunclub.com/oklahoma/events/wanenmacher-s-tulsa-arms-show-20270403
+  zip: '74120'
 - name: 50th Oregon Knife Show
   start_date: '2027-04-09'
   end_date: '2027-04-11'
@@ -238,6 +420,23 @@
   source: seed
   source_url: https://ncca.info/events/
   zip: '06355'
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-04-10'
+  end_date: '2027-04-11'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: The Music City Custom Invitational
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -253,6 +452,23 @@
   venue: The Copperline Ranch
   source_url: https://www.allaboutpocketknives.com/knife-shows/
   zip: '37076'
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: James Black Bowie Heritage Festival (includes knife show)
   start_date: '2027-04-23'
   end_date: '2027-04-24'
@@ -286,6 +502,57 @@
   organizer: PA Knife Shows
   source: seed
   source_url: https://paknifeshows.com
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-05-01'
+  end_date: '2027-05-02'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-05-22'
+  end_date: '2027-05-23'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-05-29'
+  end_date: '2027-05-30'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: BLADE Show Atlanta
   start_date: '2027-06-04'
   end_date: '2027-06-06'
@@ -303,6 +570,40 @@
   organizer: BLADE Magazine
   source: seed
   source_url: https://cobbconvention.com/calendar
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-07-03'
+  end_date: '2027-07-04'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Village of Knives Show
   start_date: '2027-07-09'
   end_date: '2027-07-10'
@@ -320,6 +621,23 @@
   admission: $5; under 18 free
   organizer: Village of Knives
   source_url: https://villageofknives.com
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-07-10'
+  end_date: '2027-07-11'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Titusville Area Knife Show
   start_date: '2027-07-30'
   end_date: '2027-07-31'
@@ -335,6 +653,57 @@
   venue: Crawford County Fair Grounds (Homeshow Building 1)
   source_url: https://iknifecollector.com/events/titusville-area-knife-show-pa
   zip: '16335'
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-08-07'
+  end_date: '2027-08-08'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-08-21'
+  end_date: '2027-08-22'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-09-04'
+  end_date: '2027-09-05'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Natchez Bowie Knife and Collectibles Show
   start_date: '2027-09-18'
   end_date: '2027-09-19'
@@ -349,6 +718,40 @@
   source: listing
   source_url: https://www.knifemagazine.com/events/
   zip: '39120'
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-09-25'
+  end_date: '2027-09-26'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-10-02'
+  end_date: '2027-10-03'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
 - name: Spirit of Steel Cutlery Roadshow
   start_date: '2027-10-08'
   end_date: '2027-10-10'
@@ -366,3 +769,102 @@
   zip: '40165'
   organizer: Spirit of Steel
   source_url: https://www.allaboutpocketknives.com/knife-shows/
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-10-09'
+  end_date: '2027-10-10'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-11-13'
+  end_date: '2027-11-14'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Wanenmacher's Tulsa Arms Show (gun & knife show)
+  start_date: '2027-11-13'
+  end_date: '2027-11-14'
+  city: Tulsa
+  state: OK
+  categories:
+  - knives
+  url: https://www.showsbee.com/fairs/28828-Wanenmacher-Tulsa-Arms-Show-2027.html
+  series_id: wanenmachers-tulsa-arms-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.showsbee.com/fairs/28828-Wanenmacher-Tulsa-Arms-Show-2027.html
+  zip: '74120'
+- name: Florida Gun & Knife Show - Melbourne
+  start_date: '2027-11-27'
+  end_date: '2027-11-28'
+  city: Melbourne
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-melbourne
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Melbourne Auditorium
+  address: 625 E. Hibiscus Blvd.
+  zip: '32901'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - DeLand
+  start_date: '2027-12-04'
+  end_date: '2027-12-05'
+  city: DeLand
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-deland
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Volusia County Fairgrounds
+  address: 3100 E. New York Ave.
+  zip: '32724'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
+- name: Florida Gun & Knife Show - West Palm Beach
+  start_date: '2027-12-18'
+  end_date: '2027-12-19'
+  city: West Palm Beach
+  state: FL
+  categories:
+  - knives
+  url: https://www.sportshowspecialists.com/show-dates
+  series_id: florida-gun-knife-show-wpb
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: South Florida Fairgrounds
+  address: 9067 Southern Blvd.
+  zip: '33411'
+  organizer: Sport Show Specialists
+  source: seed
+  source_url: https://www.sportshowspecialists.com/show-dates
