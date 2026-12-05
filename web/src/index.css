@@ -74,3 +74,12 @@ input, button, textarea { font: inherit; }
 .vinyl-hero { --s: 300px; position: absolute; top: 3rem; right: -130px; z-index: 0; pointer-events: none; opacity: .4; }
 @media (min-width: 1536px) { .vinyl-hero { --s: 460px; top: 2rem; right: -120px; opacity: .95; } }
 @media (prefers-reduced-motion: reduce) { .vinyl-disc, .vinyl-sheen { animation: none; } }
+
+/* Knife art: a big polished blade angled off the right edge, a glint that sweeps along the steel, and a small one in the header */
+.blade-hero { position: absolute; top: 1.5rem; right: -70px; width: 210px; z-index: 0; pointer-events: none; opacity: .4; transform: rotate(24deg);
+  filter: drop-shadow(0 0 26px rgb(56 189 248 / 0.35)); }
+@media (min-width: 1536px) { .blade-hero { width: 300px; right: -40px; top: 0; opacity: .95; } }
+.blade-mini { width: 13px; height: 26px; flex: none; transform: rotate(35deg); filter: drop-shadow(0 0 6px rgb(56 189 248 / 0.5)); }
+.blade-glint { animation: glint 6.5s ease-in-out infinite; }
+@keyframes glint { 0%, 55% { transform: translateX(0); } 100% { transform: translateX(300px); } }
+@media (prefers-reduced-motion: reduce) { .blade-glint { animation: none; opacity: 0; } }
