@@ -32,6 +32,39 @@
   source: listing
   source_url: https://knifemakersguild.com/shows
   zip: '37861'
+- name: Gun & Blade Show - Abilene
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Abilene
+  state: TX
+  zip: '79602'
+  venue: Taylor County Expo Center Coliseum
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/abilene-tx
+  series_id: silver-spur-gun-blade-abilene
+  admission: $8 adults; $1 kids 5-12; $14 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/abilene-tx
+- name: Gun & Knife Show - Grand Rapids
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Grand Rapids
+  state: MI
+  organizer: Sport Shows Promotions
+  url: https://migunshow.com
+  series_id: mi-gun-knife-show-grand-rapids
+  admission: $8
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://migunshow.com
+  zip: '49501'
 - name: Florida Gun & Knife Show - West Palm Beach
   start_date: '2026-12-19'
   end_date: '2026-12-20'
@@ -49,6 +82,39 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Ohio Gun, Knife & Military Show - Canfield
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Canfield
+  state: OH
+  zip: '44406'
+  venue: Canfield County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-canfield
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
+- name: Gun & Knife Show - Kalamazoo
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Kalamazoo
+  state: MI
+  organizer: Sport Shows Promotions
+  url: https://migunshow.com
+  series_id: mi-gun-knife-show-kalamazoo
+  admission: $8
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://migunshow.com
+  zip: '49005'
 - name: Florida Gun & Knife Show - Melbourne
   start_date: '2027-01-02'
   end_date: '2027-01-03'
@@ -66,6 +132,74 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Gun & Blade Show - Lubbock
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Lubbock
+  state: TX
+  zip: '79401'
+  venue: Lubbock Civic Center
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/lubbock-tx
+  series_id: silver-spur-gun-blade-lubbock
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/lubbock-tx
+- name: Ohio Gun, Knife & Military Show - Niles
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Niles
+  state: OH
+  zip: '44446'
+  venue: Niles (near Eastwood Mall)
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-niles
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
+- name: Asheville Gun & Knife Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-10'
+  city: Fletcher
+  state: NC
+  zip: '28732'
+  venue: WNC Agricultural Center
+  organizer: C & E Gun Shows
+  url: https://cegunshows.com/asheville%2C-nc
+  series_id: asheville-gun-knife-show
+  admission: $12; children 12 and under free
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://cegunshows.com/asheville%2C-nc
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-01-16'
+  end_date: '2027-01-17'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Florida Gun & Knife Show - DeLand
   start_date: '2027-01-23'
   end_date: '2027-01-24'
@@ -83,6 +217,23 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Gun & Blade Show - Odessa
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: Odessa
+  state: TX
+  zip: '79762'
+  venue: Ector County Coliseum, Bldg. G
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/odessa-tx
+  series_id: silver-spur-gun-blade-odessa
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/odessa-tx
 - name: 49th Annual Gator Knife Show
   start_date: '2027-01-29'
   end_date: '2027-01-31'
@@ -102,6 +253,23 @@
   source: seed
   source_url: https://gatorknifeshow.com/
   zip: '33804'
+- name: Ohio Gun, Knife & Military Show - Akron
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Tallmadge
+  state: OH
+  zip: '44278'
+  venue: Summit County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-akron
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Florida Gun & Knife Show - Melbourne
   start_date: '2027-02-06'
   end_date: '2027-02-07'
@@ -119,6 +287,40 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Gun & Blade Show - Midland
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Midland
+  state: TX
+  zip: '79701'
+  venue: Midland Horseshoe Pavilion
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/midland-tx
+  series_id: silver-spur-gun-blade-midland
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/midland-tx
+- name: Ohio Gun, Knife & Military Show - Niles
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Niles
+  state: OH
+  zip: '44446'
+  venue: Niles (near Eastwood Mall)
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-niles
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Oklahoma's Largest Knife Show
   start_date: '2027-02-12'
   end_date: '2027-02-13'
@@ -189,6 +391,23 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-02-20'
+  end_date: '2027-02-21'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: NCCA Wallingford Knife Show
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -222,6 +441,57 @@
   organizer: Jan Carter
   source_url: https://iknifecollector.com/events/rocket-city-knife-show-1
   zip: '35804'
+- name: Gun & Blade Show - Abilene
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Abilene
+  state: TX
+  zip: '79602'
+  venue: Taylor County Expo Center Coliseum
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/abilene-tx
+  series_id: silver-spur-gun-blade-abilene
+  admission: $8 adults; $1 kids 5-12; $14 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/abilene-tx
+- name: Ohio Gun, Knife & Military Show - Canton
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Canton
+  state: OH
+  zip: '44708'
+  venue: Stark County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-canton
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
+- name: Asheville Gun & Knife Show
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Fletcher
+  state: NC
+  zip: '28732'
+  venue: WNC Agricultural Center
+  organizer: C & E Gun Shows
+  url: https://cegunshows.com/asheville%2C-nc
+  series_id: asheville-gun-knife-show
+  admission: $12; children 12 and under free
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://cegunshows.com/asheville%2C-nc
 - name: Spirit of the Blade Custom Knife Show
   start_date: '2027-03-05'
   end_date: '2027-03-06'
@@ -272,6 +542,23 @@
   venue: Graham Arena Complex
   organizer: Minnesota Weapons Collectors Association
   zip: '55905'
+- name: Ohio Gun, Knife & Military Show - Niles
+  start_date: '2027-03-06'
+  end_date: '2027-03-07'
+  city: Niles
+  state: OH
+  zip: '44446'
+  venue: Niles (near Eastwood Mall)
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-niles
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Blade Show Texas
   start_date: '2027-03-12'
   end_date: '2027-03-13'
@@ -338,6 +625,40 @@
   organizer: Spirit of Steel
   source: seed
   source_url: https://spiritofsteelknifeshow.com
+- name: Gun & Blade Show - Odessa
+  start_date: '2027-03-20'
+  end_date: '2027-03-21'
+  city: Odessa
+  state: TX
+  zip: '79762'
+  venue: Ector County Coliseum, Bldg. G
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/odessa-tx
+  series_id: silver-spur-gun-blade-odessa
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/odessa-tx
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-03-20'
+  end_date: '2027-03-21'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Greater Shenandoah Valley Knife Show
   start_date: '2027-04-02'
   end_date: '2027-04-03'
@@ -437,6 +758,23 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Gun & Blade Show - Midland
+  start_date: '2027-04-10'
+  end_date: '2027-04-11'
+  city: Midland
+  state: TX
+  zip: '79701'
+  venue: Midland Horseshoe Pavilion
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/midland-tx
+  series_id: silver-spur-gun-blade-midland
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/midland-tx
 - name: The Music City Custom Invitational
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -502,6 +840,40 @@
   organizer: PA Knife Shows
   source: seed
   source_url: https://paknifeshows.com
+- name: Gun & Blade Show - Lubbock
+  start_date: '2027-04-24'
+  end_date: '2027-04-25'
+  city: Lubbock
+  state: TX
+  zip: '79401'
+  venue: Lubbock Civic Center
+  organizer: Silver Spur Trade Shows
+  url: https://www.silverspurtradeshows.com/show-schedule/lubbock-tx
+  series_id: silver-spur-gun-blade-lubbock
+  admission: $10 adults; $1 kids 5-12; $15 2-day pass
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.silverspurtradeshows.com/show-schedule/lubbock-tx
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-04-24'
+  end_date: '2027-04-25'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Florida Gun & Knife Show - DeLand
   start_date: '2027-05-01'
   end_date: '2027-05-02'
@@ -638,6 +1010,40 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-07-10'
+  end_date: '2027-07-11'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
+- name: Asheville Gun & Knife Show
+  start_date: '2027-07-17'
+  end_date: '2027-07-18'
+  city: Fletcher
+  state: NC
+  zip: '28732'
+  venue: WNC Agricultural Center
+  organizer: C & E Gun Shows
+  url: https://cegunshows.com/asheville%2C-nc
+  series_id: asheville-gun-knife-show
+  admission: $12; children 12 and under free
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://cegunshows.com/asheville%2C-nc
 - name: Titusville Area Knife Show
   start_date: '2027-07-30'
   end_date: '2027-07-31'
@@ -687,6 +1093,23 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-08-21'
+  end_date: '2027-08-22'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Florida Gun & Knife Show - West Palm Beach
   start_date: '2027-09-04'
   end_date: '2027-09-05'
@@ -786,6 +1209,40 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-10-16'
+  end_date: '2027-10-17'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
+- name: Asheville Gun & Knife Show
+  start_date: '2027-10-16'
+  end_date: '2027-10-17'
+  city: Fletcher
+  state: NC
+  zip: '28732'
+  venue: WNC Agricultural Center
+  organizer: C & E Gun Shows
+  url: https://cegunshows.com/asheville%2C-nc
+  series_id: asheville-gun-knife-show
+  admission: $12; children 12 and under free
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://cegunshows.com/asheville%2C-nc
 - name: Florida Gun & Knife Show - West Palm Beach
   start_date: '2027-11-13'
   end_date: '2027-11-14'
@@ -817,6 +1274,23 @@
   source: listing
   source_url: https://www.showsbee.com/fairs/28828-Wanenmacher-Tulsa-Arms-Show-2027.html
   zip: '74120'
+- name: Ohio Gun, Knife & Military Show - Berea-Cleveland
+  start_date: '2027-11-20'
+  end_date: '2027-11-21'
+  city: Middleburg Heights
+  state: OH
+  zip: '44130'
+  venue: Cuyahoga County Fairgrounds
+  organizer: Ohio Gun, Knife and Military Shows
+  url: https://ohiogunshows.com
+  series_id: ohio-gun-knife-military-berea
+  admission: $8, cash only
+  categories:
+  - knives
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ohiogunshows.com
 - name: Florida Gun & Knife Show - Melbourne
   start_date: '2027-11-27'
   end_date: '2027-11-28'
