@@ -1,0 +1,209 @@
+# Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
+# Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: Oregon Knife Collectors Mini December Show
+  start_date: '2026-12-05'
+  end_date: '2026-12-05'
+  city: Eugene
+  state: OR
+  categories:
+  - knives
+  url: https://www.laneeventscenter.org/events/category/collectibles/
+  series_id: oka-mini-december-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Lane Events Center - Wheeler Pavilion
+  address: 796 W. 13th Avenue
+  zip: '97402'
+  organizer: Oregon Knife Collectors Association
+  source: seed
+  source_url: https://www.laneeventscenter.org/events/category/collectibles/
+- name: 49th Annual Gator Knife Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Lakeland
+  state: FL
+  categories:
+  - knives
+  url: https://gatorknifeshow.com/
+  series_id: gator-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: RP Funding Center
+  address: 701 West Lime Street
+  admission: $10 for a 3-day pass
+  table_count: 225
+  organizer: Gator Knife Show
+  source: seed
+  source_url: https://gatorknifeshow.com/
+  zip: '33804'
+- name: Oklahoma's Largest Knife Show
+  start_date: '2027-02-12'
+  end_date: '2027-02-13'
+  city: Oklahoma City
+  state: OK
+  categories:
+  - knives
+  url: https://okcfairpark.com/schedule/
+  series_id: oklahomas-largest-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: OKC Fairgrounds - Centennial Building
+  address: 3001 General Pershing Blvd
+  zip: '73107'
+  admission: $5
+  organizer: OKC Fairpark
+  source: seed
+  source_url: https://okcfairpark.com/schedule/
+- name: California Custom Knife Show - Spring
+  start_date: '2027-02-20'
+  end_date: '2027-02-21'
+  city: Anaheim
+  state: CA
+  categories:
+  - knives
+  url: https://recon1.com/pages/ccks-spring
+  series_id: california-custom-knife-show-spring
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Westin Anaheim Resort
+  address: 1030 W Katella Ave
+  zip: '92802'
+  admission: Two-day general admission $25; VIP $50; cash only at the door
+  organizer: Recon1 shows
+  source: seed
+  source_url: https://recon1.com/pages/ccks-spring
+- name: NCCA Wallingford Knife Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Wallingford
+  state: CT
+  categories:
+  - knives
+  url: https://ncca.info/events/
+  series_id: ncca-wallingford-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Hilton Garden Inn
+  address: 1181 Barnes Rd
+  zip: 06492
+  organizer: Northeast Cutlery Collectors Association
+  source: seed
+  source_url: https://ncca.info/events/
+- name: Blade Show Texas
+  start_date: '2027-03-12'
+  end_date: '2027-03-13'
+  city: Fort Worth
+  state: TX
+  categories:
+  - knives
+  url: https://bladeshowtexas.com
+  series_id: blade-show-texas
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Fort Worth Convention Center
+  organizer: BLADE Magazine
+  source: seed
+  source_url: https://bladeshowtexas.com
+  zip: '76102'
+- name: Kentucky Knife Exposition
+  start_date: '2027-03-18'
+  end_date: '2027-03-19'
+  city: Shepherdsville
+  state: KY
+  categories:
+  - knives
+  url: https://spiritofsteelknifeshow.com
+  series_id: kentucky-knife-exposition
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Paroquet Springs Conference Centre
+  address: 395 Paroquet Springs Dr.
+  zip: '40165'
+  organizer: Spirit of Steel
+  source: seed
+  source_url: https://spiritofsteelknifeshow.com
+- name: Western North Carolina Custom Knife Invitational
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Mill Spring
+  state: NC
+  categories:
+  - knives
+  url: https://tryon.com/wnc-custom-knife-invitational
+  series_id: wnc-custom-knife-invitational
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Tryon International (Indoor Arena)
+  address: 25 International Boulevard
+  zip: '28756'
+  organizer: Tryon International
+  source: seed
+  source_url: https://tryon.com/wnc-custom-knife-invitational
+- name: 50th Oregon Knife Show
+  start_date: '2027-04-09'
+  end_date: '2027-04-11'
+  city: Eugene
+  state: OR
+  categories:
+  - knives
+  url: https://okca27.wildapricot.org/event-6635141
+  series_id: oregon-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Lane Events Center
+  address: 796 W 13th Ave
+  zip: '97402'
+  organizer: Oregon Knife Collectors Association
+  source: seed
+  source_url: https://okca27.wildapricot.org/event-6635141
+- name: NCCA Mystic Knife Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-11'
+  city: Mystic
+  state: CT
+  categories:
+  - knives
+  url: https://ncca.info/events/
+  series_id: ncca-mystic-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Mystic Hilton Hotel
+  address: 20 Coogan Blvd
+  organizer: Northeast Cutlery Collectors Association
+  source: seed
+  source_url: https://ncca.info/events/
+  zip: '06355'
+- name: Lehigh Valley Knife Show
+  start_date: '2027-04-24'
+  end_date: '2027-04-25'
+  city: Easton
+  state: PA
+  categories:
+  - knives
+  url: https://paknifeshows.com
+  series_id: lehigh-valley-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Charles Chrin Community Center
+  address: 4100 Green Pond Rd
+  zip: '18045'
+  organizer: PA Knife Shows
+  source: seed
+  source_url: https://paknifeshows.com
+- name: BLADE Show Atlanta
+  start_date: '2027-06-04'
+  end_date: '2027-06-06'
+  city: Atlanta
+  state: GA
+  categories:
+  - knives
+  url: https://cobbconvention.com/calendar
+  series_id: blade-show-atlanta
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Cobb Convention Center Atlanta
+  address: Two Galleria Parkway
+  zip: '30339'
+  organizer: BLADE Magazine
+  source: seed
+  source_url: https://cobbconvention.com/calendar
