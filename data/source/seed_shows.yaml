@@ -17,6 +17,21 @@
   organizer: Oregon Knife Collectors Association
   source: seed
   source_url: https://www.laneeventscenter.org/events/category/collectibles/
+- name: Rocky Top Knife Traders Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Rutledge
+  state: TN
+  categories:
+  - knives
+  url: https://knifemakersguild.com/shows
+  series_id: rocky-top-knife-traders-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Agricultural Pavilion
+  source: listing
+  source_url: https://knifemakersguild.com/shows
+  zip: '37861'
 - name: 49th Annual Gator Knife Show
   start_date: '2027-01-29'
   end_date: '2027-01-31'
