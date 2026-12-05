@@ -89,6 +89,39 @@
   organizer: Northeast Cutlery Collectors Association
   source: seed
   source_url: https://ncca.info/events/
+- name: Rocket City Knife Show
+  start_date: '2027-02-26'
+  end_date: '2027-02-27'
+  city: Huntsville
+  state: AL
+  categories:
+  - knives
+  url: https://iknifecollector.com/events/rocket-city-knife-show-1
+  series_id: rocket-city-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Jaycee Community Building
+  organizer: Jan Carter
+  source_url: https://iknifecollector.com/events/rocket-city-knife-show-1
+  zip: '35804'
+- name: Spirit of the Blade Custom Knife Show
+  start_date: '2027-03-05'
+  end_date: '2027-03-06'
+  city: Troy
+  state: OH
+  categories:
+  - custom
+  url: https://www.knifemagazine.com/event/spirit-of-the-blade-custom-knife-show/
+  series_id: spirit-of-the-blade-troy
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Duke-Lundgard Building, Miami County Fairgrounds
+  address: 650 N County Rd 25A
+  organizer: Maplewood Forge
+  source_url: https://www.knifemagazine.com/event/spirit-of-the-blade-custom-knife-show/
+  zip: '45373'
 - name: Blade Show Texas
   start_date: '2027-03-12'
   end_date: '2027-03-13'
@@ -122,6 +155,23 @@
   organizer: Spirit of Steel
   source: seed
   source_url: https://spiritofsteelknifeshow.com
+- name: Greater Shenandoah Valley Knife Show
+  start_date: '2027-04-02'
+  end_date: '2027-04-03'
+  city: Harrisonburg
+  state: VA
+  categories:
+  - knives
+  url: https://iknifecollector.com/events/shenandoah-valley-knife-collectors-1
+  series_id: shenandoah-valley-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Rockingham County Fairgrounds
+  admission: $7 adults; under 12 free
+  organizer: Shenandoah Valley Knife Collectors
+  source_url: https://iknifecollector.com/events/shenandoah-valley-knife-collectors-1
+  zip: '22803'
 - name: Western North Carolina Custom Knife Invitational
   start_date: '2027-04-03'
   end_date: '2027-04-04'
@@ -173,6 +223,37 @@
   source: seed
   source_url: https://ncca.info/events/
   zip: '06355'
+- name: The Music City Custom Invitational
+  start_date: '2027-04-17'
+  end_date: '2027-04-17'
+  city: Hermitage
+  state: TN
+  categories:
+  - custom
+  url: https://www.allaboutpocketknives.com/knife-shows/
+  series_id: music-city-custom-invitational
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Copperline Ranch
+  source_url: https://www.allaboutpocketknives.com/knife-shows/
+  zip: '37076'
+- name: James Black Bowie Heritage Festival (includes knife show)
+  start_date: '2027-04-23'
+  end_date: '2027-04-24'
+  city: Washington
+  state: AR
+  categories:
+  - custom
+  url: https://bowieknifefest.com
+  series_id: james-black-bowie-heritage-festival
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Historic Washington State Park festival grounds
+  zip: '71862'
+  organizer: James Black Bowie Heritage Festival
+  source_url: https://bowieknifefest.com
 - name: Lehigh Valley Knife Show
   start_date: '2027-04-24'
   end_date: '2027-04-25'
@@ -207,3 +288,66 @@
   organizer: BLADE Magazine
   source: seed
   source_url: https://cobbconvention.com/calendar
+- name: Village of Knives Show
+  start_date: '2027-07-09'
+  end_date: '2027-07-10'
+  city: Little Valley
+  state: NY
+  categories:
+  - knives
+  - antique
+  url: https://villageofknives.com
+  series_id: village-of-knives-little-valley
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  zip: '14755'
+  admission: $5; under 18 free
+  organizer: Village of Knives
+  source_url: https://villageofknives.com
+- name: Titusville Area Knife Show
+  start_date: '2027-07-30'
+  end_date: '2027-07-31'
+  city: Meadville
+  state: PA
+  categories:
+  - knives
+  url: https://iknifecollector.com/events/titusville-area-knife-show-pa
+  series_id: titusville-area-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Crawford County Fair Grounds (Homeshow Building 1)
+  source_url: https://iknifecollector.com/events/titusville-area-knife-show-pa
+  zip: '16335'
+- name: Natchez Bowie Knife and Collectibles Show
+  start_date: '2027-09-18'
+  end_date: '2027-09-19'
+  city: Natchez
+  state: MS
+  categories:
+  - antique
+  url: https://www.knifemagazine.com/events/
+  series_id: natchez-bowie-knife-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  source_url: https://www.knifemagazine.com/events/
+  zip: '39120'
+- name: Spirit of Steel Cutlery Roadshow
+  start_date: '2027-10-08'
+  end_date: '2027-10-10'
+  city: Shepherdsville
+  state: KY
+  categories:
+  - knives
+  url: https://www.allaboutpocketknives.com/knife-shows/
+  series_id: spirit-of-steel-cutlery-roadshow
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Paroquet Springs Conference Centre
+  address: 395 Paroquet Springs Dr.
+  zip: '40165'
+  organizer: Spirit of Steel
+  source_url: https://www.allaboutpocketknives.com/knife-shows/
