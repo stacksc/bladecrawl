@@ -132,6 +132,48 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: High Caliber Gun & Knife Show
+  start_date: '2027-01-02'
+  end_date: '2027-01-03'
+  city: Pasadena
+  state: TX
+  categories:
+  - knives
+  url: https://guns.show/shows/tx-pasadena-high-caliber-gun-knife-show-20270102
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Pasadena Convention Center & Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/tx-pasadena-high-caliber-gun-knife-show-20270102
+  zip: '77505'
+- name: North Little Rock Gun & Knife Show
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: North Little Rock
+  state: AR
+  categories:
+  - knives
+  url: https://guns.show/shows/north-little-rock-gun-knife-show-north-little-rock-event-center-north-little-roc
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: North Little Rock Event Center
+  source: listing
+  source_url: https://guns.show/shows/north-little-rock-gun-knife-show-north-little-rock-event-center-north-little-roc
+  zip: '72115'
+- name: R&R's Clarksburg Gun & Knife Show
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: Clarksburg
+  state: WV
+  categories:
+  - knives
+  url: https://guns.show/shows/r-r-s-clarksburg-gun-knife-show-clarksburg-national-guard-armory-clarksburg-wv-2-2
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Clarksburg National Guard Armory
+  source: listing
+  source_url: https://guns.show/shows/r-r-s-clarksburg-gun-knife-show-clarksburg-national-guard-armory-clarksburg-wv-2-2
+  zip: '26301'
 - name: Gun & Blade Show - Lubbock
   start_date: '2027-01-09'
   end_date: '2027-01-10'
@@ -183,6 +225,62 @@
   event_type: show
   source: seed
   source_url: https://cegunshows.com/asheville%2C-nc
+- name: Cadillac Gun & Knife Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Cadillac
+  state: MI
+  categories:
+  - knives
+  url: https://guns.show/shows/mi-cadillac-cadillac-gun-knife-show-20270109
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Wexford County Civic Center
+  source: listing
+  source_url: https://guns.show/shows/mi-cadillac-cadillac-gun-knife-show-20270109
+  zip: '49601'
+- name: Carthage Gun & Knife Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Carthage
+  state: TN
+  categories:
+  - knives
+  url: https://guns.show/shows/tn-carthage-carthage-gun-knife-show-20270109
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Smith County Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/tn-carthage-carthage-gun-knife-show-20270109
+  zip: '37030'
+- name: R&R's Hurricane Gun & Knife Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Hurricane
+  state: WV
+  categories:
+  - knives
+  url: https://guns.show/shows/r-r-s-hurricane-gun-knife-show-recs-conference-center-hurricane-wv-2027-01-09
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Putnam County Parks & Recs Conference Center
+  source: listing
+  source_url: https://guns.show/shows/r-r-s-hurricane-gun-knife-show-recs-conference-center-hurricane-wv-2027-01-09
+  zip: '25526'
+- name: Davenport Gun & Knife Show
+  start_date: '2027-01-15'
+  end_date: '2027-01-15'
+  city: Davenport
+  state: IA
+  categories:
+  - knives
+  url: https://guns.show/shows/ia-davenport-davenport-gun-knife-show-20270115
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Mississippi Valley Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/ia-davenport-davenport-gun-knife-show-20270115
+  zip: '52806'
 - name: Ohio Gun, Knife & Military Show - Berea-Cleveland
   start_date: '2027-01-16'
   end_date: '2027-01-17'
@@ -200,6 +298,63 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Matamoras Gun & Knife Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-17'
+  city: Matamoras
+  state: PA
+  categories:
+  - knives
+  url: https://guns.show/shows/pa-matamoras-matamoras-gun-knife-show-20270116
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Best Western Hotel at Hunt's Landing
+  source: listing
+  source_url: https://guns.show/shows/pa-matamoras-matamoras-gun-knife-show-20270116
+  zip: '18336'
+- name: G&S Mountain Home Gun & Knife Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-17'
+  city: Mountain Home
+  state: AR
+  categories:
+  - knives
+  url: https://guns.show/shows/ar-mountain-home-g-s-mountain-home-gun-knife-show-20270116
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Baxter County Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/ar-mountain-home-g-s-mountain-home-gun-knife-show-20270116
+  zip: '72653'
+  organizer: G&S Promotions
+- name: Warsaw Gun & Knife Show
+  start_date: '2027-01-22'
+  end_date: '2027-01-22'
+  city: Warsaw
+  state: MO
+  categories:
+  - knives
+  url: https://guns.show/shows/mo-warsaw-warsaw-gun-knife-show-20270122
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: 'American Legion #217'
+  source: listing
+  source_url: https://guns.show/shows/mo-warsaw-warsaw-gun-knife-show-20270122
+  zip: '65355'
+- name: Clive Gun and Knife Show
+  start_date: '2027-01-22'
+  end_date: '2027-01-22'
+  city: Clive
+  state: IA
+  categories:
+  - knives
+  url: https://guns.show/shows/ia-clive-clive-gun-and-knife-show-20270122
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Horizon Center
+  source: listing
+  source_url: https://guns.show/shows/ia-clive-clive-gun-and-knife-show-20270122
+  zip: '50325'
 - name: Florida Gun & Knife Show - DeLand
   start_date: '2027-01-23'
   end_date: '2027-01-24'
@@ -270,6 +425,104 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Belleville Gun & Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Belleville
+  state: IL
+  categories:
+  - knives
+  url: https://guns.show/shows/il-belleville-belleville-gun-knife-show-20270130
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Belle-Clair Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/il-belleville-belleville-gun-knife-show-20270130
+  zip: '62220'
+- name: Ferdinand Gun & Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Ferdinand
+  state: IN
+  categories:
+  - knives
+  url: https://guns.show/shows/in-ferdinand-ferdinand-gun-knife-show-20270130
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Ferdinand Community Center
+  source: listing
+  source_url: https://guns.show/shows/in-ferdinand-ferdinand-gun-knife-show-20270130
+  zip: '47532'
+- name: R&R's Lewisburg Gun & Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Lewisburg
+  state: WV
+  categories:
+  - knives
+  url: https://guns.show/shows/r-r-s-lewisburg-gun-knife-show-wv-state-fairgrounds-lewisburg-wv-2027-01-30
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: WV State Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/r-r-s-lewisburg-gun-knife-show-wv-state-fairgrounds-lewisburg-wv-2027-01-30
+  zip: '24901'
+- name: Elizabethtown Gun & Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Elizabethtown
+  state: KY
+  categories:
+  - knives
+  url: https://guns.show/shows/ky-elizabethtown-elizabethtown-gun-knife-show-20270130
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Pritchard Community Center
+  source: listing
+  source_url: https://guns.show/shows/ky-elizabethtown-elizabethtown-gun-knife-show-20270130
+  zip: '42701'
+- name: Northeast Arkansas Gun and Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Paragould
+  state: AR
+  categories:
+  - knives
+  url: https://guns.show/shows/ar-paragould-northeast-arkansas-gun-and-knife-show-20270130
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Paragould Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/ar-paragould-northeast-arkansas-gun-and-knife-show-20270130
+  zip: '72450'
+- name: Fishersville Gun & Knife Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Fishersville
+  state: VA
+  categories:
+  - knives
+  url: https://guns.show/shows/va-fishersville-fishersville-gun-knife-show-20270130
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Augusta Expo
+  source: listing
+  source_url: https://guns.show/shows/va-fishersville-fishersville-gun-knife-show-20270130
+  zip: '22939'
+- name: Bay City Gun & Knife Show
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Bay City
+  state: MI
+  categories:
+  - knives
+  url: https://guns.show/shows/mi-bay-city-bay-city-gun-knife-show-20270131
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Doubletree Hotel
+  source: listing
+  source_url: https://guns.show/shows/mi-bay-city-bay-city-gun-knife-show-20270131
+  zip: '48706'
 - name: Florida Gun & Knife Show - Melbourne
   start_date: '2027-02-06'
   end_date: '2027-02-07'
@@ -321,6 +574,49 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Willmar Winter Firearm/Knife/Coin Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Willmar
+  state: MN
+  categories:
+  - knives
+  url: https://guns.show/shows/mn-willmar-willmar-winter-firearm-knife-coin-show-20270206
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Willmar Civic Center
+  source: listing
+  source_url: https://guns.show/shows/mn-willmar-willmar-winter-firearm-knife-coin-show-20270206
+  zip: '56201'
+- name: Great Smokey Mountain Gun & Knife Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Whittier
+  state: NC
+  categories:
+  - knives
+  url: https://guns.show/shows/nc-whittier-great-smokey-mountain-gun-knife-show-20270206
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Charles Elders Event Center
+  source: listing
+  source_url: https://guns.show/shows/nc-whittier-great-smokey-mountain-gun-knife-show-20270206
+  zip: '28789'
+- name: Bloomington Gun & Knife Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Bloomington
+  state: IL
+  categories:
+  - knives
+  url: https://guns.show/shows/il-bloomington-bloomington-gun-knife-show-20270206
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Interstate Center
+  source: listing
+  source_url: https://guns.show/shows/il-bloomington-bloomington-gun-knife-show-20270206
+  zip: '61705'
+  organizer: Pope Creek Shows
 - name: Oklahoma's Largest Knife Show
   start_date: '2027-02-12'
   end_date: '2027-02-13'
@@ -339,6 +635,20 @@
   organizer: OKC Fairpark
   source: seed
   source_url: https://okcfairpark.com/schedule/
+- name: Ottumwa Gun & Knife Show
+  start_date: '2027-02-12'
+  end_date: '2027-02-12'
+  city: Ottumwa
+  state: IA
+  categories:
+  - knives
+  url: https://guns.show/shows/ia-ottumwa-ottumwa-gun-knife-show-20270212
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Bridgeview Center
+  source: listing
+  source_url: https://guns.show/shows/ia-ottumwa-ottumwa-gun-knife-show-20270212
+  zip: '52501'
 - name: Florida Gun & Knife Show - West Palm Beach
   start_date: '2027-02-13'
   end_date: '2027-02-14'
@@ -356,6 +666,34 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Holland Kiwanis Club Gun and Knife Show
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Huntingburg
+  state: IN
+  categories:
+  - knives
+  url: https://guns.show/shows/in-huntingburg-holland-kiwanis-club-gun-and-knife-show-20270213
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Huntingburg Event Center
+  source: listing
+  source_url: https://guns.show/shows/in-huntingburg-holland-kiwanis-club-gun-and-knife-show-20270213
+  zip: '47542'
+- name: R&R's Parkersburg Gun & Knife Show
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Parkersburg
+  state: WV
+  categories:
+  - knives
+  url: https://guns.show/shows/r-r-s-parkersburg-gun-knife-show-national-guard-armory-parkersburg-wv-2027-02-13
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: National Guard Armory
+  source: listing
+  source_url: https://guns.show/shows/r-r-s-parkersburg-gun-knife-show-national-guard-armory-parkersburg-wv-2027-02-13
+  zip: '26103'
 - name: California Custom Knife Show - Spring
   start_date: '2027-02-20'
   end_date: '2027-02-21'
@@ -408,6 +746,34 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Middletown Firearm & Knife Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-21'
+  city: Middletown
+  state: NY
+  categories:
+  - knives
+  url: https://guns.show/shows/ny-middletown-middletown-firearm-knife-show-20270220
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Orange County Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/ny-middletown-middletown-firearm-knife-show-20270220
+  zip: '10940'
+- name: Roseburg Rod and Gun Club Gun & Knife Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Roseburg
+  state: OR
+  categories:
+  - knives
+  url: https://guns.show/shows/or-roseburg-roseburg-rod-and-gun-club-gun-knife-show-20270220
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Douglas County Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/or-roseburg-roseburg-rod-and-gun-club-gun-knife-show-20270220
+  zip: '97470'
 - name: NCCA Wallingford Knife Show
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -492,6 +858,20 @@
   event_type: show
   source: seed
   source_url: https://cegunshows.com/asheville%2C-nc
+- name: Holland's Original Gun & Knife Show
+  start_date: '2027-02-27'
+  end_date: '2027-02-27'
+  city: Holland
+  state: MI
+  categories:
+  - knives
+  url: https://guns.show/shows/mi-holland-holland-s-original-gun-knife-show-20270227
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Holland Civic Center Place
+  source: listing
+  source_url: https://guns.show/shows/mi-holland-holland-s-original-gun-knife-show-20270227
+  zip: '49422'
 - name: Spirit of the Blade Custom Knife Show
   start_date: '2027-03-05'
   end_date: '2027-03-06'
@@ -591,6 +971,20 @@
   venue: The Show Me Center
   organizer: Missouri Gun & Knife Shows
   zip: '63703'
+- name: Vernal Gun & Knife Show
+  start_date: '2027-03-12'
+  end_date: '2027-03-13'
+  city: Vernal
+  state: UT
+  categories:
+  - knives
+  url: https://guns.show/shows/ut-vernal-vernal-gun-knife-show-20270312
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Uintah County Conference Center
+  source: listing
+  source_url: https://guns.show/shows/ut-vernal-vernal-gun-knife-show-20270312
+  zip: '84078'
 - name: Florida Gun & Knife Show - West Palm Beach
   start_date: '2027-03-13'
   end_date: '2027-03-14'
@@ -608,6 +1002,34 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Hillsville Gun and Knife Expo
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Hillsville
+  state: VA
+  categories:
+  - knives
+  url: https://guns.show/shows/va-hillsville-hillsville-gun-and-knife-expo-20270313
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: VFW Grover King Post 1115
+  source: listing
+  source_url: https://guns.show/shows/va-hillsville-hillsville-gun-and-knife-expo-20270313
+  zip: '24343'
+- name: R&R Beckley Gun & Knife Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Beckley
+  state: WV
+  categories:
+  - knives
+  url: https://guns.show/shows/r-r-beckley-gun-knife-show-beckley-raleigh-county-convention-center-beckley-wv-2-2
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Beckley Raleigh County Convention Center
+  source: listing
+  source_url: https://guns.show/shows/r-r-beckley-gun-knife-show-beckley-raleigh-county-convention-center-beckley-wv-2-2
+  zip: '25801'
 - name: Kentucky Knife Exposition
   start_date: '2027-03-18'
   end_date: '2027-03-19'
@@ -659,6 +1081,34 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Medford Rifle & Pistol Club Spring Gun & Knife Show
+  start_date: '2027-03-20'
+  end_date: '2027-03-20'
+  city: Medford
+  state: OR
+  categories:
+  - knives
+  url: https://guns.show/shows/or-medford-medford-rifle-pistol-club-spring-gun-knife-show-20270320
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Medford Rifle & Pistol Club Indoor Pistol Range
+  source: listing
+  source_url: https://guns.show/shows/or-medford-medford-rifle-pistol-club-spring-gun-knife-show-20270320
+  zip: '97501'
+- name: Westland Gun and Knife Show
+  start_date: '2027-03-20'
+  end_date: '2027-03-20'
+  city: Westland
+  state: MI
+  categories:
+  - knives
+  url: https://guns.show/shows/mi-westland-westland-gun-and-knife-show-20270320
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: VFW Post 3323
+  source: listing
+  source_url: https://guns.show/shows/mi-westland-westland-gun-and-knife-show-20270320
+  zip: '48186'
 - name: Greater Shenandoah Valley Knife Show
   start_date: '2027-04-02'
   end_date: '2027-04-03'
@@ -707,6 +1157,20 @@
   source: listing
   source_url: https://boisegunclub.com/oklahoma/events/wanenmacher-s-tulsa-arms-show-20270403
   zip: '74120'
+- name: Tipton Gun & Knife Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Tipton
+  state: IN
+  categories:
+  - knives
+  url: https://guns.show/shows/in-tipton-tipton-gun-knife-show-20270403
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Tipton County Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/in-tipton-tipton-gun-knife-show-20270403
+  zip: '46072'
 - name: 50th Oregon Knife Show
   start_date: '2027-04-09'
   end_date: '2027-04-11'
@@ -724,6 +1188,20 @@
   organizer: Oregon Knife Collectors Association
   source: seed
   source_url: https://okca27.wildapricot.org/event-6635141
+- name: Amery VFW Gun and Knife Show
+  start_date: '2027-04-09'
+  end_date: '2027-04-09'
+  city: Amery
+  state: WI
+  categories:
+  - knives
+  url: https://guns.show/shows/amery-vfw-gun-and-knife-show-amery-ice-arena-amery-wi-2027-04-09
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Amery Ice Arena
+  source: listing
+  source_url: https://guns.show/shows/amery-vfw-gun-and-knife-show-amery-ice-arena-amery-wi-2027-04-09
+  zip: '54001'
 - name: NCCA Mystic Knife Show
   start_date: '2027-04-10'
   end_date: '2027-04-11'
@@ -775,6 +1253,20 @@
   event_type: show
   source: seed
   source_url: https://www.silverspurtradeshows.com/show-schedule/midland-tx
+- name: Mountain View Gun & Knife Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-11'
+  city: Mountain View
+  state: AR
+  categories:
+  - knives
+  url: https://guns.show/shows/ar-mountain-view-mountain-view-gun-knife-show-20270410
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Mountain View Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/ar-mountain-view-mountain-view-gun-knife-show-20270410
+  zip: '72560'
 - name: The Music City Custom Invitational
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -807,6 +1299,20 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: 505 Production's Socorro Gun & Knife Show
+  start_date: '2027-04-17'
+  end_date: '2027-04-17'
+  city: Socorro
+  state: NM
+  categories:
+  - knives
+  url: https://guns.show/shows/nm-socorro-505-production-s-socorro-gun-knife-show-20270417
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Socorro Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/nm-socorro-505-production-s-socorro-gun-knife-show-20270417
+  zip: '87801'
 - name: James Black Bowie Heritage Festival (includes knife show)
   start_date: '2027-04-23'
   end_date: '2027-04-24'
@@ -823,6 +1329,20 @@
   zip: '71862'
   organizer: James Black Bowie Heritage Festival
   source_url: https://bowieknifefest.com
+- name: Wapak Knife Show
+  start_date: '2027-04-23'
+  end_date: '2027-04-23'
+  city: Wapakoneta
+  state: OH
+  categories:
+  - knives
+  url: https://guns.show/shows/oh-wapakoneta-wapak-knife-show-20270423
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: 'Knights of Columbus #1272'
+  source: listing
+  source_url: https://guns.show/shows/oh-wapakoneta-wapak-knife-show-20270423
+  zip: '45895'
 - name: Lehigh Valley Knife Show
   start_date: '2027-04-24'
   end_date: '2027-04-25'
@@ -874,6 +1394,20 @@
   event_type: show
   source: seed
   source_url: https://ohiogunshows.com
+- name: Windom Spring Firearm, Knife & Coin Show
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Windom
+  state: MN
+  categories:
+  - knives
+  url: https://guns.show/shows/mn-windom-windom-spring-firearm-knife-coin-show-20270424
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Windom Community Center
+  source: listing
+  source_url: https://guns.show/shows/mn-windom-windom-spring-firearm-knife-coin-show-20270424
+  zip: '56101'
 - name: Florida Gun & Knife Show - DeLand
   start_date: '2027-05-01'
   end_date: '2027-05-02'
@@ -891,6 +1425,20 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: Gadsden Gun & Knife Show
+  start_date: '2027-05-01'
+  end_date: '2027-05-01'
+  city: Gadsden
+  state: AL
+  categories:
+  - knives
+  url: https://guns.show/shows/al-gadsden-gadsden-gun-knife-show-20270501
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: The Venue at Coosa Landing
+  source: listing
+  source_url: https://guns.show/shows/al-gadsden-gadsden-gun-knife-show-20270501
+  zip: '35902'
 - name: Florida Gun & Knife Show - Melbourne
   start_date: '2027-05-22'
   end_date: '2027-05-23'
@@ -925,6 +1473,20 @@
   organizer: Sport Show Specialists
   source: seed
   source_url: https://www.sportshowspecialists.com/show-dates
+- name: JT's Kingsport Gun and Knife Show
+  start_date: '2027-05-29'
+  end_date: '2027-05-29'
+  city: Kingsport
+  state: TN
+  categories:
+  - knives
+  url: https://guns.show/shows/tn-kingsport-jt-s-kingsport-gun-and-knife-show-20270529
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: Meadowview Convention Center
+  source: listing
+  source_url: https://guns.show/shows/tn-kingsport-jt-s-kingsport-gun-and-knife-show-20270529
+  zip: '37660'
 - name: BLADE Show Atlanta
   start_date: '2027-06-04'
   end_date: '2027-06-06'
@@ -942,6 +1504,20 @@
   organizer: BLADE Magazine
   source: seed
   source_url: https://cobbconvention.com/calendar
+- name: Muscle Shoals Gun & Knife Show
+  start_date: '2027-06-05'
+  end_date: '2027-06-05'
+  city: Muscle Shoals
+  state: AL
+  categories:
+  - knives
+  url: https://guns.show/shows/al-muscle-shoals-muscle-shoals-gun-knife-show-20270605
+  last_verified: '2026-12-06'
+  event_type: show
+  venue: North Alabama Fairgrounds
+  source: listing
+  source_url: https://guns.show/shows/al-muscle-shoals-muscle-shoals-gun-knife-show-20270605
+  zip: '35661'
 - name: Florida Gun & Knife Show - DeLand
   start_date: '2027-06-26'
   end_date: '2027-06-27'
